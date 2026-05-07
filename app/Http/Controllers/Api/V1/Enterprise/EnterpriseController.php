@@ -235,7 +235,7 @@ class EnterpriseController extends Controller
         
         // Step 3: Generate recommendations
         $learningPath = $this->mlService->getUserLearningPath(auth()->id());
-        $steps[] = ['step' => 'recommendations', 'status' => 'completed', 'data' => $learningPath]];
+        $steps[] = ['step' => 'recommendations', 'status' => 'completed', 'data' => $learningPath];
         
         return [
             'workflow' => 'code_analysis',
