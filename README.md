@@ -1,55 +1,163 @@
-# 🚀 Code Efficiency Optimization System (CEOS)
+# Code Efficiency Optimization System
 
-## 🌟 **The Most Advanced Backend System Ever Built**
+A Laravel-based backend system for code analysis and optimization.
 
-> **Warning**: This is not your average Laravel application. This is an **Enterprise-grade, Quantum-enabled, Blockchain-secured, AI-powered, Microservices-based, Kubernetes-orchestrated, Real-time, Chaos-tested, A/B-optimized system** that represents the pinnacle of modern software engineering.
+## 🚀 Features
 
-## 🎓 **About CEOS**
+- **Code Analysis**: Intelligent code quality analysis and suggestions
+- **Performance Monitoring**: Real-time performance metrics and analytics
+- **User Management**: Authentication, authorization, and user profiles
+- **Project Management**: Create, organize, and manage coding projects
+- **File Management**: Upload, organize, and version control files
+- **API Documentation**: Comprehensive REST API with Swagger documentation
+- **Real-time Updates**: WebSocket integration for live notifications
+- **Security**: JWT authentication, rate limiting, and input validation
 
-**Code Efficiency Optimization System (CEOS)** is a full-stack intelligent platform that helps developers write better, faster, and cleaner code.
+## 🛠️ Tech Stack
 
-## 🎓 **Project Overview**
-
-This is a **Graduation Project** from the **Faculty of Computer Science** that represents the pinnacle of modern software engineering. CEOS combines cutting-edge technologies to create an intelligent code analysis and optimization system that helps developers worldwide improve their code quality and efficiency.
-
-## 🌟 **What Makes CEOS Special?**
-
-CEOS is not just another code analyzer - it's a **comprehensive development ecosystem** that integrates:
-- **🤖 Artificial Intelligence** for intelligent code analysis
-- **⚛️ Quantum Computing** for advanced optimization
-- **⛓️ Blockchain Technology** for secure verification
-- **🚀 Enterprise Architecture** for scalability
-- **📊 Advanced Analytics** for insights
-- **🛡️ Military-Grade Security** for protection
-- **⚡ Lightning Performance** for reliability
-
-Simply upload or paste your code → our AI engine analyzes it → you get:
-- ✅ Detected issues & bugs
-- ✅ Efficiency score (0–100)
-- ✅ Optimized version of your code
-- ✅ Detailed suggestions with explanations
-- ✅ Chat interface to discuss your code with AI
-
-## 🛠️ **Tech Stack**
-- **Backend**: Laravel 12, PHP 8.2, MySQL 8.0, Redis 7
+- **Backend**: Laravel 12, PHP 8.2
+- **Database**: MySQL 8.0, Redis 7
 - **Frontend**: React 18, TypeScript, TailwindCSS
-- **AI/ML**: OpenAI GPT-4, Custom ML Models
-- **Infrastructure**: Docker, Kubernetes, Nginx
-- **Monitoring**: Prometheus, Grafana, Jaeger
-- **Real-time**: WebSocket, Server-Sent Events
-- **DevOps**: GitHub Actions, CI/CD Pipeline
-- **Security**: JWT, Rate Limiting, CORS
-- **Advanced**: Quantum Computing, Blockchain, GraphQL
+- **Testing**: PHPUnit, Feature and Unit tests
+- **Documentation**: OpenAPI/Swagger
+- **Development**: Docker, Docker Compose
+- **Security**: JWT, CORS, Rate Limiting
 
 ---
 
-## 📋 **Table of Contents**
+## � Quick Start
 
-1. [🏗️ System Architecture](#-system-architecture)
-2. [🚀 Quick Start](#-quick-start)
-3. [🔧 Core Features](#-core-features)
-4. [📁 File Structure](#-file-structure)
-5. [🔌 API Endpoints](#-api-endpoints)
+### Prerequisites
+- PHP 8.2+
+- MySQL 8.0+
+- Redis 7+
+- Composer
+- Docker & Docker Compose
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/amiramahmoud77/code-efficiency-optimization-system-v2.git
+cd code-efficiency-optimization-system-v2
+
+# Install dependencies
+composer install
+
+# Copy environment file
+cp .env.example .env
+
+# Generate application key
+php artisan key:generate
+
+# Run database migrations
+php artisan migrate
+
+# Start the development server
+php artisan serve
+```
+
+### Docker Setup
+
+```bash
+# Start all services
+docker-compose up -d
+
+# View logs
+docker-compose logs -f
+
+# Stop services
+docker-compose down
+```
+
+## 📋 API Endpoints
+
+### Authentication
+```
+POST /api/register     # User registration
+POST /api/login        # User login
+POST /api/logout       # User logout
+GET  /api/user         # Get current user
+```
+
+### Projects
+```
+POST   /api/projects        # Create project
+GET    /api/projects        # Get user projects
+GET    /api/projects/{id}    # Get project details
+PUT    /api/projects/{id}    # Update project
+DELETE /api/projects/{id}    # Delete project
+```
+
+### Code Analysis
+```
+POST /api/analyze         # Submit code for analysis
+GET  /api/results/{id}     # Get analysis results
+```
+
+## 🧪 Testing
+
+```bash
+# Run all tests
+php artisan test
+
+# Run specific test
+php artisan test --filter CodeAnalysisTest
+
+# Generate coverage report
+vendor/bin/phpunit --coverage-clover=coverage.xml
+```
+
+## 📁 File Structure
+
+```
+app/
+├── Http/
+│   ├── Controllers/
+│   │   ├── Api/
+│   │   │   └── V1/
+│   │   │       ├── AuthController.php
+│   │   │       ├── ProjectController.php
+│   │   │       └── AnalysisController.php
+│   └── Middleware/
+├── Models/
+│   ├── User.php
+│   ├── Project.php
+│   └── AnalysisResult.php
+├── Services/
+│   ├── CodeAnalysisService.php
+│   └── AuthService.php
+└── Jobs/
+    └── AnalyzeCodeJob.php
+```
+
+## �️ Development
+
+### Environment Variables
+```env
+APP_NAME=Laravel
+APP_ENV=local
+APP_KEY=base64:...
+APP_DEBUG=true
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=code_efficiency
+DB_USERNAME=root
+DB_PASSWORD=password
+```
+
+### Contributing
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests
+5. Submit a pull request
+
+## 📄 License
+
+This project is licensed under the MIT License.
 6. [🛡️ Security Features](#️-security-features)
 7. [⚡ Performance Optimizations](#-performance-optimizations)
 8. [🐳 Docker & Kubernetes](#-docker--kubernetes)
@@ -1038,6 +1146,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 *Built with ❤️ and cutting-edge technology by the CEOS Team*
-#   W o r k f l o w   u p d a t e   0 5 / 0 7 / 2 0 2 6   2 1 : 1 8 : 0 2  
- #   C I / C D   D e b u g   0 5 / 0 7 / 2 0 2 6   2 2 : 1 9 : 3 7  
+#   W o r k f l o w   u p d a t e   0 5 / 0 7 / 2 0 2 6   2 1 : 1 8 : 0 2 
+ 
+ #   C I / C D   D e b u g   0 5 / 0 7 / 2 0 2 6   2 2 : 1 9 : 3 7 
+ 
  
