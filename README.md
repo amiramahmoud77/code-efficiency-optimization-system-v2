@@ -1,40 +1,61 @@
 # Code Efficiency Optimization System
 
-A Laravel-based backend system for code analysis and optimization.
+<div align="center">
 
-## 🚀 Features
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel)
+![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php)
+![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql)
+![Redis](https://img.shields.io/badge/Redis-7+-DC382D?style=for-the-badge&logo=redis)
 
-- **Code Analysis**: Intelligent code quality analysis and suggestions
-- **Performance Monitoring**: Real-time performance metrics and analytics
-- **User Management**: Authentication, authorization, and user profiles
-- **Project Management**: Create, organize, and manage coding projects
-- **File Management**: Upload, organize, and version control files
-- **API Documentation**: Comprehensive REST API with Swagger documentation
-- **Real-time Updates**: WebSocket integration for live notifications
-- **Security**: JWT authentication, rate limiting, and input validation
+</div>
 
-## 🛠️ Tech Stack
+## 📖 About
 
-- **Backend**: Laravel 12, PHP 8.2
-- **Database**: MySQL 8.0, Redis 7
-- **Frontend**: React 18, TypeScript, TailwindCSS
-- **Testing**: PHPUnit, Feature and Unit tests
-- **Documentation**: OpenAPI/Swagger
-- **Development**: Docker, Docker Compose
-- **Security**: JWT, CORS, Rate Limiting
+A sophisticated Laravel-based backend system designed for intelligent code analysis, performance optimization, and development workflow enhancement. This platform leverages modern technologies to provide developers with comprehensive tools for improving code quality, tracking project metrics, and streamlining the development process.
+
+## ✨ Features
+
+### 🔍 **Code Analysis**
+- **Intelligent Analysis**: Advanced algorithms for code quality assessment
+- **Performance Metrics**: Real-time performance monitoring and insights
+- **Smart Suggestions**: AI-powered recommendations for code improvements
+- **Security Scanning**: Automated vulnerability detection and reporting
+
+### 👥 **User Management**
+- **Secure Authentication**: JWT-based authentication system
+- **Role-Based Access**: Granular permission management
+- **Profile Management**: Comprehensive user profile system
+- **Activity Tracking**: Detailed user activity logs
+
+### 📁 **Project Management**
+- **Project Creation**: Easy project setup and configuration
+- **Collaboration Tools**: Team-based project management
+- **Version Control**: Integrated Git workflow management
+- **Progress Tracking**: Real-time project progress monitoring
+
+### � **File Management**
+- **Secure Upload**: Encrypted file upload system
+- **Version Control**: File versioning and history
+- **Organization**: Smart file categorization and tagging
+- **Access Control**: Granular file permission management
+
+### 📚 **Documentation**
+- **API Documentation**: Comprehensive OpenAPI/Swagger specs
+- **Interactive Docs**: User-friendly API exploration
+- **Code Examples**: Detailed implementation examples
+- **Best Practices**: Development guidelines and standards
 
 ---
 
-## � Quick Start
+## 🚀 Quick Start
 
-### Prerequisites
-- PHP 8.2+
-- MySQL 8.0+
-- Redis 7+
-- Composer
-- Docker & Docker Compose
+### 📋 Prerequisites
+- ![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=flat-square&logo=php) **8.2+**
+- ![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=flat-square&logo=mysql) **8.0+**
+- ![Redis](https://img.shields.io/badge/Redis-7+-DC382D?style=flat-square&logo=redis) **7+**
+- ![Composer](https://img.shields.io/badge/Composer-2.0+-8856F2?style=flat-square&logo=composer) **Latest**
 
-### Installation
+### ⚡ Installation
 
 ```bash
 # Clone the repository
@@ -44,56 +65,54 @@ cd code-efficiency-optimization-system-v2
 # Install dependencies
 composer install
 
-# Copy environment file
+# Environment setup
 cp .env.example .env
-
-# Generate application key
 php artisan key:generate
 
-# Run database migrations
+# Database setup
 php artisan migrate
 
-# Start the development server
+# Start development server
 php artisan serve
 ```
 
-### Docker Setup
+### 🐳 Docker Development
 
 ```bash
 # Start all services
 docker-compose up -d
 
-# View logs
-docker-compose logs -f
+# View application logs
+docker-compose logs -f app
 
-# Stop services
+# Stop all services
 docker-compose down
 ```
 
-## 📋 API Endpoints
+## � API Documentation
 
-### Authentication
-```
-POST /api/register     # User registration
-POST /api/login        # User login
-POST /api/logout       # User logout
-GET  /api/user         # Get current user
-```
+### 🔐 Authentication Endpoints
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| `POST` | `/api/auth/register` | User registration |
+| `POST` | `/api/auth/login` | User authentication |
+| `POST` | `/api/auth/logout` | User logout |
+| `GET` | `/api/user/profile` | Get user profile |
 
-### Projects
-```
-POST   /api/projects        # Create project
-GET    /api/projects        # Get user projects
-GET    /api/projects/{id}    # Get project details
-PUT    /api/projects/{id}    # Update project
-DELETE /api/projects/{id}    # Delete project
-```
+### 📁 Project Management
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| `POST` | `/api/projects` | Create new project |
+| `GET` | `/api/projects` | List user projects |
+| `GET` | `/api/projects/{id}` | Get project details |
+| `PUT` | `/api/projects/{id}` | Update project |
+| `DELETE` | `/api/projects/{id}` | Delete project |
 
-### Code Analysis
-```
-POST /api/analyze         # Submit code for analysis
-GET  /api/results/{id}     # Get analysis results
-```
+### 🔍 Code Analysis
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| `POST` | `/api/analysis/submit` | Submit code for analysis |
+| `GET` | `/api/analysis/results/{id}` | Get analysis results |
 
 ## 🧪 Testing
 
@@ -101,14 +120,14 @@ GET  /api/results/{id}     # Get analysis results
 # Run all tests
 php artisan test
 
-# Run specific test
-php artisan test --filter CodeAnalysisTest
-
-# Generate coverage report
+# Run tests with coverage
 vendor/bin/phpunit --coverage-clover=coverage.xml
+
+# Run specific test suite
+php artisan test --testsuite=Feature
 ```
 
-## 📁 File Structure
+## 📁 Project Structure
 
 ```
 app/
@@ -131,33 +150,63 @@ app/
     └── AnalyzeCodeJob.php
 ```
 
-## �️ Development
+## 🛠️ Development
 
-### Environment Variables
+### 🔧 Environment Configuration
 ```env
-APP_NAME=Laravel
+# Application
+APP_NAME="Code Efficiency System"
 APP_ENV=local
-APP_KEY=base64:...
 APP_DEBUG=true
+APP_KEY=your-app-key-here
 
+# Database
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=code_efficiency
 DB_USERNAME=root
 DB_PASSWORD=password
+
+# Cache
+CACHE_DRIVER=redis
+REDIS_HOST=127.0.0.1
+REDIS_PASSWORD=null
+REDIS_PORT=6379
 ```
 
-### Contributing
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests
-5. Submit a pull request
+### 🤝 Contributing
+
+We welcome contributions! Please follow these steps:
+
+1. **Fork** the repository
+2. **Create** a feature branch (`git checkout -b feature/amazing-feature`)
+3. **Commit** your changes (`git commit -m 'Add amazing feature'`)
+4. **Push** to the branch (`git push origin feature/amazing-feature`)
+5. **Open** a Pull Request
+
+### 📋 Development Guidelines
+
+- Follow **PSR-12** coding standards
+- Write **tests** for new features
+- Update **documentation** for API changes
+- Use **conventional commits** format
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+---
+
+<div align="center">
+
+**Made with ❤️ by [Amir Mahmoud](https://github.com/amiramahmoud77)**
+
+[![GitHub stars](https://img.shields.io/github/stars/amiramahmoud77/code-efficiency-optimization-system-v2?style=social)](https://github.com/amiramahmoud77/code-efficiency-optimization-system-v2/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/amiramahmoud77/code-efficiency-optimization-system-v2?style=social)](https://github.com/amiramahmoud77/code-efficiency-optimization-system-v2/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/amiramahmoud77/code-efficiency-optimization-system-v2)](https://github.com/amiramahmoud77/code-efficiency-optimization-system-v2/issues)
+
+</div>
 6. [🛡️ Security Features](#️-security-features)
 7. [⚡ Performance Optimizations](#-performance-optimizations)
 8. [🐳 Docker & Kubernetes](#-docker--kubernetes)
