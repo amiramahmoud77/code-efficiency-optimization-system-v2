@@ -76,7 +76,7 @@ jobs:
         DB_PASSWORD: password
 
     - name: Run tests
-      run: vendor/bin/phpunit --coverage-clover=coverage.xml --verbose
+      run: vendor/bin/phpunit --coverage-clover=coverage.xml --no-coverage
 
     - name: Upload coverage to Codecov
       uses: codecov/codecov-action@v3
