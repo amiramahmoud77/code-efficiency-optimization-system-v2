@@ -18,7 +18,7 @@ jobs:
         image: mysql:8.0
         env:
           MYSQL_ROOT_PASSWORD: password
-          MYSQL_DATABASE: laravel_test
+          MYSQL_DATABASE: code_efficiency
         ports:
           - 3306:3306
         options: >-
@@ -36,8 +36,9 @@ jobs:
           --health-interval=10s
           --health-timeout=5s
           --health-retries=3
-          -v ${{ github.workspace }}/.github/redis.conf:/usr/local/etc/redis/redis.conf
-          redis-server /usr/local/etc/redis/redis.conf
+          --appendonly yes
+          --maxmemory 256mb
+          --maxmemory-policy allkeys-lru
 
     steps:
     - name: Checkout code
@@ -64,18 +65,29 @@ jobs:
     - name: Generate application key
       run: php artisan key:generate
 
+    - name: Debug environment
+      run: |
+        php --version
+        composer --version
+        php artisan --version
+        php artisan config:cache
+        php artisan route:list
+        mysql --version
+        echo "Checking database connection..."
+        php artisan tinker --execute="DB::connection()->getPdo();"
+
     - name: Run migrations
       run: php artisan migrate --force
       env:
         DB_CONNECTION: mysql
         DB_HOST: 127.0.0.1
         DB_PORT: 3306
-        DB_DATABASE: laravel_test
+        DB_DATABASE: code_efficiency
         DB_USERNAME: root
         DB_PASSWORD: password
 
     - name: Run tests
-      run: vendor/bin/phpunit --coverage-clover=coverage.xml
+      run: vendor/bin/phpunit --coverage-clover=coverage.xml --verbose
 
     - name: Upload coverage to Codecov
       uses: codecov/codecov-action@v3
