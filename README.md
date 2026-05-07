@@ -1,6 +1,4 @@
-مرحباً! سأقوم بتحويل الكود إلى لغة Markdown النقية مع الحفاظ على المحتوى والهيكلية قدر الإمكان:
 
-```markdown
 # CEOS - Code Efficiency Optimization System
 
 **🎓 Graduation Project · Faculty of Computer Science**
