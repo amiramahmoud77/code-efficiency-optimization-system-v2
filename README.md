@@ -207,11 +207,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 [![GitHub issues](https://img.shields.io/github/issues/amiramahmoud77/code-efficiency-optimization-system-v2)](https://github.com/amiramahmoud77/code-efficiency-optimization-system-v2/issues)
 
 </div>
-11. [⛓️ Blockchain Integration](#️-blockchain-integration)
-12. [📊 Monitoring & Observability](#-monitoring--observability)
-13. [🔄 CI/CD Pipeline](#-cicd-pipeline)
-14. [🧪 Testing](#-testing)
-15. [🚀 Deployment](#-deployment)
 
 ---
 
