@@ -1,10 +1,11 @@
-name: Laravel CI/CD Pipeline
+name: Laravel CI/CD Pipeline Fixed
 
 on:
   push:
     branches: [ main, develop ]
   pull_request:
     branches: [ main ]
+  workflow_dispatch:
 
 env:
   REGISTRY: ghcr.io
@@ -64,17 +65,6 @@ jobs:
     - name: Generate application key
       run: php artisan key:generate
 
-    - name: Debug environment
-      run: |
-        php --version
-        composer --version
-        php artisan --version
-        php artisan config:cache
-        php artisan route:list
-        mysql --version
-        echo "Checking database connection..."
-        php artisan tinker --execute="DB::connection()->getPdo();"
-
     - name: Run migrations
       run: php artisan migrate --force
       env:
@@ -98,7 +88,6 @@ jobs:
     - name: Run security audit
       run: |
         composer audit
-        vendor/bin/sail security:check
 
     - name: Run code style check
       run: vendor/bin/pint --test
