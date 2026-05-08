@@ -23,7 +23,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
-![GPT-4](https://img.shields.io/badge/GPT--4-74AA9C?style=flat&logo=openai&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-8B5CF6?style=flat)
 ![JWT](https://img.shields.io/badge/Sanctum_·_JWT-D63AFF?style=flat)
 
@@ -33,6 +32,13 @@
   <img src="https://img.shields.io/badge/AI--Engine-Active-blue" alt="AI Active" />
   <img src="https://img.shields.io/badge/Security-Sanctum-success" alt="Security" />
   <img src="https://img.shields.io/github/stars/amiramahmoud77/code-efficiency-optimization-system?style=social" alt="Stars" />
+</p>
+
+## 📸 System Architecture
+
+
+<p align="center">
+  <img src="assets/ceos-modern-orchestrator.png" width="95%" alt="CEOS Core Modern Backend Architecture" />
 </p>
 
 ## 📋 Table of Contents
@@ -49,11 +55,9 @@
 | 08 | [Performance](#performance-optimizations) |
 | 09 | [Docker & Kubernetes](#docker--kubernetes) |
 | 10 | [AI & Machine Learning](#ai--machine-learning) |
-| 11 | [Quantum Computing](#quantum-computing) |
-| 12 | [Blockchain](#blockchain-integration) |
-| 13 | [Monitoring](#monitoring--observability) |
-| 14 | [Testing](#testing) |
-| 15 | [Deployment](#deployment) |
+| 11 | [Monitoring](#monitoring--observability) |
+| 12 | [Testing](#testing) |
+| 13 | [Deployment](#deployment) |
 
 ---
 
@@ -114,9 +118,6 @@ docker-compose up -d
 
 # Install PHP dependencies
 composer install
-
-# Install Node.js dependencies
-npm install
 
 # Generate application key
 php artisan key:generate
@@ -216,7 +217,7 @@ kubectl port-forward svc/laravel-nginx-service 8080:80 -n production
 | Technology | Role |
 |-----------|------|
 | ⚡ FastAPI | AI Microservice |
-| 🤖 OpenAI GPT-4 | AI Engine |
+| 🤖 OpenAI | AI Engine |
 
 ### Frontend
 
@@ -558,94 +559,6 @@ $prediction = $mlService->predictCodeQuality($code, $language);
 ]
 ```
 
-### Personalized Learning
-
-```php
-$learningPath = $mlService->getUserLearningPath($userId);
-
-// Returns:
-[
-    'current_level'             => 'advanced',
-    'recommended_topics'        => [...],
-    'next_milestone'            => 'expert',
-    'estimated_time_to_mastery' => [...],
-    'personalized_challenges'   => [...]
-]
-```
-
----
-
-## Quantum Computing
-
-### Quantum Optimization
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Quantum+Computing+Simulation+%E2%9A%9B%EF%B8%8F;Blockchain+Verification+%E2%9B%93%EF%B8%8F;Future-Proof+Technology" alt="Advanced Typing SVG" />
-</div>
-
-
-```php
-$quantumService = new QuantumOptimizationService();
-$result = $quantumService->optimizeCodeStructure($metrics);
-
-// Returns:
-[
-    'quantum_advantage'     => 1.8,
-    'optimization_score'   => 94.2,
-    'entanglement_patterns' => [...],
-    'quantum_circuit_depth' => 15
-]
-```
-
-### Quantum Annealing
-
-```php
-$annealingResult = $quantumService->simulateQuantumAnnealing($problem);
-
-// Returns:
-[
-    'solution'               => [...],
-    'energy'                 => 0.23,
-    'quantum_speedup'        => 0.045,
-    'convergence_iterations' => 127
-]
-```
-
----
-
-## Blockchain Integration
-
-### Code Verification
-
-```php
-$blockchain = new CodeVerificationService();
-$verification = $blockchain->submitCodeForVerification($codeData);
-
-// Returns:
-[
-    'transaction_id'      => 'tx_abc123',
-    'block_hash'          => '0xdef456...',
-    'verification_status' => 'confirmed',
-    'blockchain_proof'    => [...]
-]
-```
-
-### Smart Contracts
-
-```php
-$contract = $blockchain->createSmartContract($contractData);
-
-// Returns:
-[
-    'contract_id'      => 'contract_789',
-    'contract_address' => '0x123...',
-    'gas_used'         => 125000,
-    'transaction_hash' => '0xabc...'
-]
-```
-
----
-
 ## Monitoring & Observability
 
 ### 📈 Metrics Collection
@@ -707,6 +620,10 @@ docker-compose down        # Stop services
 ```
 
 ### ☸️ Kubernetes
+
+<p align="center">
+  <img src="assets/k8s-cluster-setup.png" width="90%" alt="Laravel Backend K8s Setup" />
+</p>
 
 ```bash
 kubectl apply -f k8s/ -n staging                                   # Staging
@@ -774,53 +691,7 @@ curl -X GET http://localhost:8000/api/submission/1/result \
   -H "Authorization: Bearer YOUR_TOKEN"
 ```
 
-### AI-Powered Analysis
 
-```bash
-# 🔮 Predict code quality
-curl -X POST http://localhost:8000/api/ml/predict-quality \
-  -H "Authorization: Bearer YOUR_TOKEN" \
-  -d '{"code":"function example(){return \"Hello\";}","language":"php"}'
-
-# 🎯 Get personalized learning path
-curl -X GET http://localhost:8000/api/ml/learning-path \
-  -H "Authorization: Bearer YOUR_TOKEN"
-
-# 🔍 Detect plagiarism
-curl -X POST http://localhost:8000/api/ml/detect-plagiarism \
-  -H "Authorization: Bearer YOUR_TOKEN" \
-  -d '{"code":"function test(){return true;}"}'
-```
-
-### Quantum Optimization
-
-```bash
-# 🌌 Optimize code structure with quantum computing
-curl -X POST http://localhost:8000/api/quantum/optimize \
-  -H "Authorization: Bearer YOUR_TOKEN" \
-  -d '{"metrics":{"cyclomatic_complexity":8,"lines_of_code":150,"coupling":3}}'
-
-# ⚛️ Run quantum annealing
-curl -X POST http://localhost:8000/api/quantum/annealing \
-  -H "Authorization: Bearer YOUR_TOKEN" \
-  -d '{"problem":{"variables":["x1","x2","x3"],"constraints":["x1+x2<=10","x2+x3<=15"]}}'
-```
-
-### Blockchain Features
-
-```bash
-# 🔗 Verify code on blockchain
-curl -X POST http://localhost:8000/api/blockchain/verify \
-  -H "Authorization: Bearer YOUR_TOKEN" \
-  -d '{"code_hash":"abc123...","code_content":"function test(){return true;}"}'
-
-# 📜 Create smart contract
-curl -X POST http://localhost:8000/api/blockchain/contract \
-  -H "Authorization: Bearer YOUR_TOKEN" \
-  -d '{"name":"CodeAnalysisContract","code":"contract CodeAnalysis { ... }"}'
-```
-
----
 
 ## Configuration
 
