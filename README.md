@@ -1,6 +1,16 @@
 # Code Efficiency Optimization System
 
 > 🎓 Graduation Project · Faculty of Computer Science
+> <div align="center">
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Your+Code,+Optimized+%E2%9A%9B%EF%B8%8F;AI-Powered+Code+Analysis+%F0%9F%A4%96;Deep+Efficiency+Scoring;Quantum+%26+Blockchain+Ready" alt="CEOS Typing SVG" />
+  </a>
+
+  <p><i>Leveraging cutting-edge AI to refine, improve, and secure your source code.</i></p>
+
+---
+</div>
 
 ![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP_8.2-8892BF?style=flat&logo=php&logoColor=white)
@@ -18,6 +28,12 @@
 ![JWT](https://img.shields.io/badge/Sanctum_·_JWT-D63AFF?style=flat)
 
 ---
+<p align="center">
+  <img src="https://img.shields.io/badge/Maintained%3F-yes-green.svg" alt="Maintained" />
+  <img src="https://img.shields.io/badge/AI--Engine-Active-blue" alt="AI Active" />
+  <img src="https://img.shields.io/badge/Security-Sanctum-success" alt="Security" />
+  <img src="https://img.shields.io/github/stars/amiramahmoud77/code-efficiency-optimization-system?style=social" alt="Stars" />
+</p>
 
 ## 📋 Table of Contents
 
@@ -145,6 +161,10 @@ kubectl port-forward svc/laravel-nginx-service 8080:80 -n production
 
 ## Core Features
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Intelligent+Insights+%F0%9F%A7%A0;Real-time+Optimization+%E2%9A%A1;Secure+Analysis+%F0%9F%9B%A1%EF%B8%8F" alt="Features Typing SVG" />
+</div>
+
 ### 🤖 AI-Powered Code Analysis
 - **GPT-4 Integration:** Real-time code analysis with OpenAI
 - **Machine Learning:** Custom models for code quality prediction
@@ -178,6 +198,9 @@ kubectl port-forward svc/laravel-nginx-service 8080:80 -n production
 ---
 
 ## Tech Stack
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=2000&pause=1000&color=FACC15&center=true&vCenter=true&width=500&lines=Core+Technologies+%E2%9A%9B%EF%B8%8F;Powerful+Backend;Scalable+Infrastructure" alt="Tech Typing SVG" />
+</div>
 
 ### Backend & Database
 
@@ -314,7 +337,9 @@ fresh-laravel/
 ---
 
 ## API Endpoints
-
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=2000&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=System+APIs+Explorer+%F0%9F%93%A1;Secure+Endpoints;RESTful+Architecture" alt="API Typing SVG" />
+</div>
 ### 🔐 Authentication
 
 | Method | Endpoint | Description |
@@ -430,6 +455,10 @@ Strict-Transport-Security: max-age=31536000
 ---
 
 ## Performance Optimizations
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2000&pause=1000&color=EF4444&center=true&vCenter=true&width=500&lines=High+Availability+%F0%9F%93%88;Low+Latency+Responses+%E2%9A%A1;99.9%25+Uptime+SLA" alt="Metrics Typing SVG" />
+</div>
+
 
 | Metric | Value |
 |--------|-------|
@@ -549,6 +578,11 @@ $learningPath = $mlService->getUserLearningPath($userId);
 ## Quantum Computing
 
 ### Quantum Optimization
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Quantum+Computing+Simulation+%E2%9A%9B%EF%B8%8F;Blockchain+Verification+%E2%9B%93%EF%B8%8F;Future-Proof+Technology" alt="Advanced Typing SVG" />
+</div>
+
 
 ```php
 $quantumService = new QuantumOptimizationService();
@@ -909,3 +943,6 @@ CEOS represents the pinnacle of modern web development, combining cutting-edge t
 
 ---
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=1500&color=6366F1&center=true&vCenter=true&width=550&lines=Developed+with+passion+by+Amira+Mahmoud+%F0%9F%87%AA%F0%9F%87%AC;Graduation+Project+2026+%F0%9F%8E%93;Let's+build+the+future+together!" alt="Final Footer Typing SVG" />
+</div>
