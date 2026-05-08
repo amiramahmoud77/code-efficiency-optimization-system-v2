@@ -2,8 +2,6 @@
 
 > 🎓 Graduation Project · Faculty of Computer Science
 
-## The Most Advanced Backend System Ever Built
-
 ![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP_8.2-8892BF?style=flat&logo=php&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
